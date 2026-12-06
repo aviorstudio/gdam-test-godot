@@ -21,7 +21,7 @@ elif stage == "unit":
     target.mkdir(parents=True)
     for name in ("project.godot", "icon.svg", "icon.svg.import"):
         shutil.copy2(root / name, target / name)
-    result = subprocess.run([str(root / ".artifacts/godot/bin/godot"), "--headless", "--editor", "--path", str(target), "--import", "--quit"], capture_output=True, text=True, timeout=120)
+    result = subprocess.run([os.environ.get("GODOT_BIN", "godot"), "--headless", "--editor", "--path", str(target), "--import", "--quit"], capture_output=True, text=True, timeout=120)
     output = result.stdout + result.stderr
     (root / ".artifacts/import.log").write_text(output)
     if result.returncode or "ERROR:" in output:

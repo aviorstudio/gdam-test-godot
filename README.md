@@ -1,20 +1,15 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: c036e59aa796af9945742be8eda2c1c66bf0aba7011294245857715d7950854f -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 18d3412a97d8225c78a2a65071fc7a61d02bee6cf4a2e832e20f8b65c8651997 -->
 
 # gdam Godot fixture
 
-Empty Godot consumer fixture for addon tooling. It has no game scene or export preset.
+This empty Godot project is a consumer fixture for add-on tooling.
 
-Install [mise](https://mise.jdx.dev/) and run `mise install`, then run `mise run check`. The gate validates the project and imports a disposable copy with the verified engine, leaving authored resources unchanged. Export templates are unnecessary for this fixture.
-
-For the shared engine installer, check out the reviewed helper source first:
+## Contributor checks
 
 ```sh
-git clone https://github.com/nicodes/tools.git .ci-tools
-git -C .ci-tools checkout --detach 71540eb673ebd47162de3b78bb6ffbf77605d2ab
+mise run setup
+mise run build
+mise run test
 ```
 
-Declared tests produce source evidence from the current verification session in `.artifacts/verification`.
-
-## Contributor task interface
-
-Contributor tool versions and task entry points live in the native Mise configuration. Use `mise run lint` for source checks, `mise run test` for the applicable behavioral tests, and `mise run check` for the complete supported gate. `mise run clean` removes declared generated outputs while preserving source, credentials and retained data. This package has no application development service.
+Setup installs the locked Godot editor and checks its version. Build checks the authored project and icon. The unit test imports a disposable copy with that editor and verifies the imported icon. `mise run check` runs all three stages. `mise run clean` removes generated import files and logs.
