@@ -1,7 +1,8 @@
 {
   "version": 2,
   "requirements": {
-    "aviorstudio/gd-audio": "v0.0.3"
+    "aviorstudio/gd-audio": "v0.0.3",
+    "aviorstudio/gdam-test-addon": "v0.0.1"
   },
   "addons": {
     "aviorstudio/gd-audio@v0.0.3": {
@@ -18,6 +19,25 @@
       "installs": [
         {
           "path": "addons/@aviorstudio_gd-audio",
+          "required_by": [
+            "gdam.toml"
+          ]
+        }
+      ]
+    },
+    "aviorstudio/gdam-test-addon@v0.0.1": {
+      "name": "aviorstudio/gdam-test-addon",
+      "tag": "v0.0.1",
+      "github_release_id": 477744728,
+      "commit_sha": "4921f43320bc43bcdbd0f2c63bb0524aa6d8bcfd",
+      "asset_id": 863995890,
+      "asset_name": "@aviorstudio_gdam-test-addon.zip",
+      "asset_digest": "sha256:c3d20ee8ebc77629d60a571efac3d0b6279cd5a78321810e0395fb5b791c776b",
+      "published_at": "2026-12-11T06:09:36Z",
+      "editor_plugin": true,
+      "installs": [
+        {
+          "path": "addons/@aviorstudio_gdam-test-addon",
           "required_by": [
             "gdam.toml"
           ]
