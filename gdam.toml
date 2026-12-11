@@ -1,0 +1,4 @@
+[addons."aviorstudio/gd-audio"]
+tag = "v0.0.3"
+mutable = true
+editor_plugin = false

@@ -24,6 +24,17 @@ url = "https://github.com/cli/cli/releases/download/v2.83.0/gh_2.83.0_linux_amd6
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/312497351"
 provenance = "github-attestations"
 
+[[tools."github:aviorstudio/gdam"]]
+version = "0.4.0"
+backend = "github:aviorstudio/gdam"
+specifiers = ["0.4.0"]
+
+[tools."github:aviorstudio/gdam"."platforms.linux-x64"]
+checksum = "sha256:439aa71a8636e7d85862c7049ed0e4f6780a04ebc3d1dad664987797f2139769"
+url = "https://github.com/aviorstudio/gdam/releases/download/v0.4.0/gdam_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/aviorstudio/gdam/releases/assets/863695218"
+provenance = "github-attestations"
+
 [[tools."github:godotengine/godot"]]
 version = "4.7.2-stable"
 backend = "github:godotengine/godot"
@@ -38,14 +49,14 @@ url = "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot
 url_api = "https://api.github.com/repos/godotengine/godot/releases/assets/519687862"
 
 [[tools."github:nicodes/akros"]]
-version = "0.0.15"
+version = "0.0.30"
 backend = "github:nicodes/akros"
-specifiers = ["0.0.15"]
+specifiers = ["0.0.30"]
 
 [tools."github:nicodes/akros"."platforms.linux-x64"]
-checksum = "sha256:e8180c7b7c2973803334a0a682615ef12de1256de0b7c8c53115ac06a3c45052"
-url = "https://github.com/nicodes/akros/releases/download/v0.0.15/akros-v0.0.15-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/nicodes/akros/releases/assets/839594706"
+checksum = "sha256:65fd82520c91fe881fb52df0537e1381dd524b89c6892d401e0118da9d6c068d"
+url = "https://github.com/nicodes/akros/releases/download/v0.0.30/akros-v0.0.30-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/nicodes/akros/releases/assets/863585409"
 provenance = "github-attestations"
 
 [[tools.gitleaks]]

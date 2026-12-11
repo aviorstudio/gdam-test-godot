@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "requirements": {
+    "aviorstudio/gd-audio": "v0.0.3"
+  },
+  "addons": {
+    "aviorstudio/gd-audio@v0.0.3": {
+      "name": "aviorstudio/gd-audio",
+      "tag": "v0.0.3",
+      "github_release_id": 477685770,
+      "commit_sha": "b2f0deffea553d1a7780420a356f12bce4b91d23",
+      "asset_id": 863748337,
+      "asset_name": "@aviorstudio_gd-audio.zip",
+      "asset_digest": "sha256:93b47f2c8d493640cc2216e85cec40d8369b631beeb506a3222733d7ae548b34",
+      "published_at": "2026-12-11T04:42:46Z",
+      "editor_plugin": true,
+      "mutable": true,
+      "installs": [
+        {
+          "path": "addons/@aviorstudio_gd-audio",
+          "required_by": [
+            "gdam.toml"
+          ]
+        }
+      ]
+    }
+  }
+}
