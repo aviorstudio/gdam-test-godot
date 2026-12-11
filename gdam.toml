@@ -2,3 +2,7 @@
 tag = "v0.0.3"
 mutable = true
 editor_plugin = false
+
+[addons."aviorstudio/gdam-test-addon"]
+tag = "v0.0.1"
+editor_plugin = false
