@@ -10,3 +10,8 @@ required_checks = ["Build and test"]
 rule = "C-STRUCT"
 path = ".github/workflows/release.yml"
 reason = "The fixture is consumed directly from reviewed source."
+
+[project]
+name = "GDAM"
+kind = "support"
+component = "fixture"
