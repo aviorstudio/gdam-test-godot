@@ -1,15 +1,13 @@
-version = 1
-stack = "github-actions"
+version = 2
+
+[[recipes]]
+name = "godot-app"
+path = "."
 
 [merge]
 mode = "auto"
 validate_stale = false
 required_checks = ["Build and test"]
-
-[[check.allow]]
-rule = "C-STRUCT"
-path = ".github/workflows/release.yml"
-reason = "The fixture is consumed directly from reviewed source."
 
 [project]
 name = "GDAM"
