@@ -1,0 +1,17 @@
+name: Example app setup
+description: Prepare the example application tools
+inputs:
+  task:
+    description: Mode to run
+  cache:
+    description: Selected caches
+  subject-path:
+    description: Files to attest
+runs:
+  using: composite
+  steps:
+    - uses: nicodes/akros/actions/app@05a91130aac7957a33b4751a56ddfba7e41b5d92  # v0.11.3
+      with:
+        task: ${{ inputs.task }}
+        cache: ${{ inputs.cache }}
+        subject-path: ${{ inputs.subject-path }}

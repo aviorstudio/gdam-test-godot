@@ -1,0 +1,21 @@
+name: merge
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+  schedule: [{cron: '17 6 * * *'}]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  merge:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion != 'skipped' &&
+      contains(fromJSON('["pull_request","push","workflow_dispatch"]'), github.event.workflow_run.event))
+    permissions: {contents: write}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.akros

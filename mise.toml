@@ -1,0 +1,24 @@
+[tools]
+gh = "2.83.0"
+[settings]
+task.run_auto_install = false
+[tasks.help]
+description = "List implemented commands"
+run = "echo 'mise run test'"
+[tasks.setup]
+description = "Prepare dependencies"
+run = "mise install"
+[tasks.build]
+description = "Build product"
+run = "cargo build --locked"
+[tasks.test]
+description = "Run test groups"
+depends = ["test:lint", "test:unit", "test:security"]
+[tasks."test:lint"]
+run = "akros check"
+[tasks."test:unit"]
+description = "Run isolated behavior tests"
+run = "cargo test --locked"
+[tasks."test:security"]
+description = "Run applicable security checks"
+run = "cargo audit"

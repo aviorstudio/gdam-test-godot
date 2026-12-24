@@ -1,0 +1,15 @@
+name: Configuration fixture
+on:
+  push:
+    branches: [probe/akros-configuration-check]
+
+permissions: {}
+
+jobs:
+  fixture:
+    name: Configuration fixture
+    permissions:
+      contents: read
+    uses: nicodes/akros/.github/workflows/check-configuration.yml@d594cbe73cb006f28bdb7e6b5031364b43803226
+    with:
+      runner: ubuntu-24.04
